@@ -1,3 +1,5 @@
+> **Moved:** koh.lol now lives at https://github.com/HandProtocol/handprotocol/tree/main/kohdotlol — this repo is archived.
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
